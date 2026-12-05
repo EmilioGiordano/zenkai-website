@@ -187,13 +187,13 @@ const release = await fetchLatestRelease();
   }
 
   /* ==========================================================================
-     Spacious 3-Pane Zenkai Window (Sharp corners, faithful to themes.png)
+     Spacious 3-Pane Zenkai Window (8px corners, like a Windows 11 window)
      ========================================================================== */
   .app-window {
     width: 100%;
     background: var(--win-bg);
     border: 1px solid var(--hairline-strong);
-    border-radius: var(--radius-lg);
+    border-radius: 8px;
     box-shadow: var(--win-shadow);
     overflow: hidden;
     display: flex;

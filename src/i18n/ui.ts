@@ -43,7 +43,7 @@ const en = {
 
   hero: {
     kicker: 'Rust + GPUI / IronCalc / AGPL-3.0 / 100% Local',
-    title: 'A calm, native spreadsheet for files <em>too large</em> for the usual tools.',
+    title: 'A <em>lightweight and ultrafast</em> SpreadSheets, with tabs and built-in AI.',
     sub: 'Open, edit and save <code>.xlsx</code>, <code>.csv</code> and <code>.tsv</code> files with the usual Excel keyboard shortcuts.',
     ctaDownload: 'Download for Windows',
     ctaTry: 'Try the grid',
@@ -315,7 +315,7 @@ const es: Dict = {
 
   hero: {
     kicker: 'Rust + GPUI / IronCalc / AGPL-3.0 / 100% local',
-    title: 'Hoja de cálculo nativa y tranquila para archivos <em>demasiado grandes</em>.',
+    title: 'Hoja de cálculo <em>ligera y ultrarrápida</em>, con pestañas e IA integrada.',
     sub: 'Abre, edita y guarda archivos <code>.xlsx</code>, <code>.csv</code> y <code>.tsv</code> con los atajos de teclado de Excel de siempre.',
     ctaDownload: 'Descargar para Windows',
     ctaTry: 'Prueba la cuadrícula',
