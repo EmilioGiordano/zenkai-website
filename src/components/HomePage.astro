@@ -4,6 +4,7 @@ import Hero from './Hero.astro';
 import VirtualGridSection from './VirtualGridSection.astro';
 import ProvidersSection from './ProvidersSection.astro';
 import DownloadSection from './DownloadSection.astro';
+import FeedbackSection from './FeedbackSection.astro';
 import Footer from './Footer.astro';
 import { LANG_STORAGE_KEY, homePath, otherLang, t, type Lang } from '../i18n/ui';
 import '../styles/v4.css';
@@ -34,6 +35,7 @@ const alt = otherLang(lang);
         <div class="v4-nav-links">
           <a href="#grid">{d.nav.grid}</a>
           <a href="#providers">{d.nav.ai}</a>
+          <a href="#feedback">{d.nav.feedback}</a>
           <a href="#download">{d.nav.download}</a>
         </div>
         <div class="v4-nav-actions">
@@ -68,6 +70,7 @@ const alt = otherLang(lang);
       <Hero lang={lang} />
       <VirtualGridSection lang={lang} />
       <ProvidersSection lang={lang} />
+      <FeedbackSection lang={lang} />
 
       <!-- Unified single-artwork backdrop spanning seamlessly across Download + Footer -->
       <div class="v15-closing-band">
