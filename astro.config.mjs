@@ -25,4 +25,9 @@ export default defineConfig({
   // Public URL, used for canonical, hreflang and social preview links.
   site: 'https://getzenkai.com',
   integrations: [preact(), localized404],
+  vite: {
+    server: {
+      proxy: { '/feedback': 'http://localhost:4321' },
+    },
+  },
 });
