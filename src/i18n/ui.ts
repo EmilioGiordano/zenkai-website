@@ -33,6 +33,7 @@ const en = {
     primary: 'Primary',
     grid: 'Grid',
     ai: 'AI',
+    feedback: 'Feedback',
     download: 'Download',
     github: 'Zenkai on GitHub',
     themeToggle: 'Toggle light and dark theme',
@@ -117,6 +118,18 @@ const en = {
       text: 'Build KPIs and charts from plain tables.',
     },
     providersLabel: 'Works with your existing account',
+  },
+
+  feedback: {
+    title: 'Tell us what is <em>broken</em> or <em>missing</em>.',
+    lead: 'Report a bug, suggest an idea or ask anything. No sign-up, and the team reads every message.',
+    panel: 'What do you want to tell us?',
+    kinds: [
+      { value: 'error', icon: '🐞', title: 'Report a bug', hint: 'Crashes, wrong results or files that will not open.' },
+      { value: 'suggestion', icon: '💡', title: 'Suggestion or feedback', hint: 'Propose an improvement or rate a feature.' },
+      { value: 'other', icon: '💬', title: 'Other question', hint: 'Questions or offers to collaborate.' },
+    ],
+    lookup: 'Check a report you sent',
   },
 
   download: {
@@ -305,6 +318,7 @@ const es: Dict = {
     primary: 'Principal',
     grid: 'Cuadrícula',
     ai: 'IA',
+    feedback: 'Feedback',
     download: 'Descargar',
     github: 'Zenkai en GitHub',
     themeToggle: 'Cambiar entre tema claro y oscuro',
@@ -389,6 +403,18 @@ const es: Dict = {
       text: 'Arma KPI y gráficos a partir de tus tablas.',
     },
     providersLabel: 'Funciona con tu cuenta actual',
+  },
+
+  feedback: {
+    title: 'Cuéntanos qué <em>falla</em> o qué <em>falta</em>.',
+    lead: 'Reporta un error, propón una mejora o pregunta lo que quieras. Sin registro, y el equipo lee cada mensaje.',
+    panel: '¿Qué quieres contarnos?',
+    kinds: [
+      { value: 'error', icon: '🐞', title: 'Reportar un error', hint: 'Fallos, cierres o archivos que no abren.' },
+      { value: 'suggestion', icon: '💡', title: 'Sugerencia u opinión', hint: 'Propón una mejora u opina sobre una función.' },
+      { value: 'other', icon: '💬', title: 'Otra consulta', hint: 'Preguntas o propuestas para colaborar.' },
+    ],
+    lookup: 'Ver un reporte enviado',
   },
 
   download: {
