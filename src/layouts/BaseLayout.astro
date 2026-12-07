@@ -1,6 +1,7 @@
 ---
 import '../styles/tokens.css';
 import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
 import { LANG_STORAGE_KEY, defaultLang, homePath, languages, t, type Lang } from '../i18n/ui';
 
 interface Props {
@@ -73,14 +74,20 @@ const autoRedirect = alternates && lang === defaultLang;
     <!-- Zero-FOUC theme initialization -->
     <script is:inline>
       (function () {
-        try {
-          var saved = localStorage.getItem('zenkai-natural-theme');
-          if (saved === 'dark' || saved === 'light') {
-            document.documentElement.setAttribute('data-theme', saved);
-          }
-        } catch (e) {}
+        function applySavedTheme() {
+          try {
+            var saved = localStorage.getItem('zenkai-natural-theme');
+            if (saved === 'dark' || saved === 'light') {
+              document.documentElement.setAttribute('data-theme', saved);
+            }
+          } catch (e) {}
+        }
+        applySavedTheme();
+        document.addEventListener('astro:after-swap', applySavedTheme);
       })();
     </script>
+
+    <ClientRouter />
 
     <!-- Google Fonts: Newsreader, Plus Jakarta Sans, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

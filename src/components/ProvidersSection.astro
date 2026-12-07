@@ -212,12 +212,14 @@ const spark = [42, 55, 48, 62, 58, 74, 88];
 
 <script>
   // "Approve all" applies the proposed fixes in the mockup; pressing it again undoes them.
-  document.querySelectorAll<HTMLElement>('[data-review]').forEach((fig) => {
-    const btn = fig.querySelector<HTMLButtonElement>('[data-review-toggle]');
-    btn?.addEventListener('click', () => {
-      const applied = fig.classList.toggle('is-applied');
-      btn.textContent = (applied ? btn.dataset.undo : btn.dataset.apply) ?? '';
-      btn.setAttribute('aria-pressed', String(applied));
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll<HTMLElement>('[data-review]').forEach((fig) => {
+      const btn = fig.querySelector<HTMLButtonElement>('[data-review-toggle]');
+      btn?.addEventListener('click', () => {
+        const applied = fig.classList.toggle('is-applied');
+        btn.textContent = (applied ? btn.dataset.undo : btn.dataset.apply) ?? '';
+        btn.setAttribute('aria-pressed', String(applied));
+      });
     });
   });
 </script>
