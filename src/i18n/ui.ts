@@ -50,8 +50,8 @@ const en = {
   },
 
   grid: {
-    title: 'Scroll a million rows and <em>16,384 columns</em> without stutter.',
-    lead: 'Zenkai only draws the cells on screen. Loading, saving and IronCalc recalculation run off the UI thread. Drag the rails or use the wheel to move across the full Excel grid.',
+    title: 'Grid',
+    lead: 'Zenkai only draws the cells on screen. Loading, saving and IronCalc recalculation run off the UI thread.',
     viewport: 'Viewport',
     drawn: 'Drawn',
     virtual: 'Virtual',
@@ -322,8 +322,8 @@ const es: Dict = {
   },
 
   grid: {
-    title: 'Recorre un millón de filas y <em>16.384 columnas</em> sin tirones.',
-    lead: 'Zenkai solo dibuja las celdas que ves. La carga, el guardado y los cálculos de IronCalc corren en segundo plano. Arrastra las barras o usa la rueda para recorrer toda la hoja de Excel.',
+    title: 'Grilla',
+    lead: 'Zenkai solo dibuja las celdas que ves. La carga, el guardado y los cálculos de IronCalc corren en segundo plano.',
     viewport: 'Vista',
     drawn: 'Dibujadas',
     virtual: 'Virtual',
