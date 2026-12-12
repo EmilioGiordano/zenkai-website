@@ -322,7 +322,7 @@ const es: Dict = {
   },
 
   grid: {
-    title: 'Grid',
+    title: 'Grilla',
     lead: 'Zenkai solo dibuja las celdas que ves. La carga, el guardado y los cálculos de IronCalc corren en segundo plano.',
     viewport: 'Vista',
     drawn: 'Dibujadas',
